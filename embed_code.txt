@@ -1,0 +1,9 @@
+Video URL:
+https://okmaaterpiece7.github.io/player/?list=https://raw.githubusercontent.com/okmaaterpiece7/6a93079ed47e2bae/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://okmaaterpiece7.github.io/player/?list=https://raw.githubusercontent.com/okmaaterpiece7/6a93079ed47e2bae/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng ([DeadToons]): https://user-images.lasyhost.tech/subtitles/f72fe6cec44a40c6a0b4d24f514b8f72.srt
+  - eng ([DeadToons]): https://user-images.lasyhost.tech/subtitles/a10d97dfaf22d02ef4dfea4e15cc5aa4.srt
